@@ -1,0 +1,2067 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ילד נינג'ה (@ninja_kid_official) • הפיד של נלסון</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;700;800;900&display=swap" rel="stylesheet" />
+  <style>
+    /* איפוס בסיסי והגדרת טיפוגרפיה */
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+    }
+
+    html,
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: 'Heebo', sans-serif;
+      background-color: #ffffff;
+      color: #000000;
+      line-height: 1.5;
+    }
+
+    .hidden {
+      display: none !important;
+    }
+
+    .no-scroll {
+      overflow: hidden;
+    }
+
+    .mt-8 {
+      margin-top: 8px;
+    }
+
+    .container {
+      max-width: 1024px;
+      margin-left: auto;
+      margin-right: auto;
+      padding-left: 16px;
+      padding-right: 16px;
+    }
+
+    /* כפתורים בעיצוב שחור-לבן נקי */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-family: inherit;
+      font-size: 12px;
+      font-weight: 700;
+      padding: 8px 14px;
+      border-radius: 8px;
+      border: 1px solid #000000;
+      cursor: pointer;
+      transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+      text-decoration: none;
+    }
+
+    .btn-primary {
+      background-color: #000000;
+      color: #ffffff;
+      border-color: #000000;
+    }
+
+    .btn-primary:hover {
+      background-color: #262626;
+    }
+
+    .btn-secondary {
+      background-color: #ffffff;
+      color: #000000;
+      border-color: #000000;
+    }
+
+    .btn-secondary:hover {
+      background-color: #f5f5f5;
+    }
+
+    .btn-soft {
+      background-color: #ffffff;
+      color: #000000;
+      border-color: #d4d4d4;
+      padding: 6px 12px;
+    }
+
+    .btn-soft:hover {
+      background-color: #f5f5f5;
+    }
+
+    .btn-sm {
+      padding: 4px 10px;
+      font-size: 12px;
+    }
+
+    .btn-xs {
+      padding: 4px 10px;
+      font-size: 11px;
+    }
+
+    .btn-ghost-danger {
+      background-color: #ffffff;
+      color: #525252;
+      border-color: #d4d4d4;
+    }
+
+    .btn-ghost-danger:hover {
+      background-color: #f5f5f5;
+      color: #000000;
+    }
+
+    /* סרגל ניווט עליון */
+    .top-header {
+      position: sticky;
+      top: 0;
+      z-index: 30;
+      background-color: #ffffff;
+      border-bottom: 1px solid #d4d4d4;
+    }
+
+    .header-inner {
+      padding-top: 12px;
+      padding-bottom: 12px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .brand-group {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .brand-badge {
+      width: 36px;
+      height: 36px;
+      border-radius: 9999px;
+      background-color: #000000;
+      color: #ffffff;
+      font-size: 14px;
+      font-weight: 800;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .brand-name {
+      font-size: 16px;
+      font-weight: 700;
+    }
+
+    .brand-handle {
+      font-size: 12px;
+      color: #525252;
+      background-color: #fafafa;
+      border: 1px solid #d4d4d4;
+      border-radius: 9999px;
+      padding: 2px 10px;
+    }
+
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    /* אזור התוכן הראשי והפרופיל */
+    .main-content {
+      padding-top: 24px;
+      padding-bottom: 32px;
+    }
+
+    .profile-section {
+      border-bottom: 1px solid #d4d4d4;
+      padding-bottom: 24px;
+      margin-bottom: 24px;
+    }
+
+    .profile-layout {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+    }
+
+    @media (min-width: 768px) {
+      .profile-layout {
+        flex-direction: row;
+        align-items: flex-start;
+      }
+    }
+
+    /* עמודת תמונת הפרופיל */
+    .profile-avatar-column {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      flex-shrink: 0;
+    }
+
+    .avatar-frame {
+      width: 144px;
+      height: 144px;
+      border-radius: 9999px;
+      border: 1px solid #d4d4d4;
+      background-color: #f5f5f5;
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .avatar-img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .avatar-fallback {
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 8px;
+    }
+
+    .fallback-code {
+      font-size: 18px;
+      font-weight: 800;
+    }
+
+    .fallback-label {
+      font-size: 11px;
+      color: #525252;
+      margin-top: 2px;
+    }
+
+    .avatar-controls {
+      margin-top: 12px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .avatar-note {
+      margin: 8px 0 0;
+      font-size: 11px;
+      color: #737373;
+      text-align: center;
+      max-width: 220px;
+      line-height: 1.35;
+    }
+
+    /* עמודת פרטי הפרופיל */
+    .profile-info-column {
+      flex: 1;
+      width: 100%;
+    }
+
+    .profile-top-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding-bottom: 16px;
+      border-bottom: 1px solid #e5e5e5;
+    }
+
+    .profile-titles {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      gap: 8px;
+    }
+
+    .profile-name {
+      margin: 0;
+      font-size: 28px;
+      font-weight: 900;
+    }
+
+    .profile-divider {
+      color: #a3a3a3;
+      font-weight: 700;
+    }
+
+    .profile-handle {
+      font-size: 17px;
+      font-weight: 700;
+      color: #262626;
+    }
+
+    .profile-top-buttons {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .stats-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 24px;
+      padding-top: 12px;
+      padding-bottom: 12px;
+      border-bottom: 1px solid #e5e5e5;
+      font-size: 14px;
+    }
+
+    .stat-number {
+      font-weight: 900;
+    }
+
+    .stat-label {
+      color: #404040;
+    }
+
+    .profile-bio {
+      margin: 16px 0 0;
+      font-size: 15px;
+      font-weight: 500;
+      line-height: 1.65;
+    }
+
+    .profile-book-credit {
+      margin: 6px 0 0;
+      font-size: 13px;
+      color: #525252;
+    }
+
+    /* סרגל כותרת הפיד ומתג התצוגה */
+    .feed-toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 20px;
+    }
+
+    .feed-title {
+      margin: 0;
+      font-size: 20px;
+      font-weight: 900;
+    }
+
+    .feed-subtitle {
+      margin: 2px 0 0;
+      font-size: 12px;
+      color: #525252;
+    }
+
+    .view-switcher {
+      display: inline-flex;
+      border: 1px solid #d4d4d4;
+      border-radius: 8px;
+      overflow: hidden;
+      background-color: #ffffff;
+    }
+
+    .view-btn {
+      font-family: inherit;
+      padding: 6px 14px;
+      font-size: 12px;
+      font-weight: 700;
+      background-color: #ffffff;
+      color: #000000;
+      border: none;
+      cursor: pointer;
+      transition: background-color 0.15s ease;
+    }
+
+    .view-btn + .view-btn {
+      border-right: 1px solid #d4d4d4;
+    }
+
+    .view-btn:hover {
+      background-color: #f5f5f5;
+    }
+
+    .view-btn.is-active {
+      background-color: #e5e5e5;
+      color: #000000;
+    }
+
+    /* רשת פוסטים ופיד מלא */
+    .posts-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 20px;
+    }
+
+    @media (min-width: 768px) {
+      .posts-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    .posts-grid.is-full-feed {
+      grid-template-columns: 1fr;
+    }
+
+    .post-card {
+      border: 1px solid #d4d4d4;
+      border-radius: 16px;
+      background-color: #ffffff;
+      padding: 20px;
+      cursor: pointer;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: border-color 0.15s ease;
+    }
+
+    .post-card:hover {
+      border-color: #a3a3a3;
+    }
+
+    .post-card-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      font-size: 12px;
+      color: #404040;
+      padding-bottom: 10px;
+      margin-bottom: 12px;
+      border-bottom: 1px solid #e5e5e5;
+    }
+
+    .post-card-location-wrap {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      min-width: 0;
+    }
+
+    .post-num-circle {
+      width: 24px;
+      height: 24px;
+      border-radius: 9999px;
+      border: 1px solid #d4d4d4;
+      background-color: #f5f5f5;
+      color: #000000;
+      font-weight: 700;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .post-location-text {
+      font-weight: 500;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .post-card-top-right {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-shrink: 0;
+    }
+
+    .post-badge {
+      border: 1px solid #d4d4d4;
+      background-color: #fafafa;
+      color: #000000;
+      font-weight: 700;
+      border-radius: 6px;
+      padding: 2px 8px;
+    }
+
+    .post-card-title {
+      margin: 0 0 8px;
+      font-size: 18px;
+      font-weight: 900;
+      line-height: 1.35;
+    }
+
+    .post-card:hover .post-card-title {
+      text-decoration: underline;
+    }
+
+    .post-card-body {
+      margin: 0 0 16px;
+      font-size: 14px;
+      color: #262626;
+      line-height: 1.65;
+    }
+
+    .post-card-body.is-clamped {
+      display: -webkit-box;
+      -webkit-line-clamp: 4;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+
+    .full-feed-comments {
+      margin-top: 16px;
+      padding-top: 12px;
+      border-top: 1px solid #e5e5e5;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .full-feed-comments-title {
+      font-size: 12px;
+      font-weight: 700;
+      color: #000000;
+    }
+
+    .full-feed-comment-item {
+      border: 1px solid #e5e5e5;
+      border-radius: 8px;
+      padding: 10px;
+      background-color: #fafafa;
+      font-size: 12px;
+    }
+
+    .comment-author-inline {
+      font-weight: 700;
+      color: #000000;
+    }
+
+    .comment-text-inline {
+      color: #262626;
+    }
+
+    .post-card-footer {
+      margin-top: 16px;
+      padding-top: 12px;
+      border-top: 1px solid #e5e5e5;
+    }
+
+    .tags-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-bottom: 14px;
+    }
+
+    .tag-chip {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 500;
+      color: #262626;
+      background-color: #f5f5f5;
+      border: 1px solid #e5e5e5;
+      border-radius: 6px;
+      padding: 2px 8px;
+    }
+
+    .post-card-bottom-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .post-card-hint {
+      font-size: 12px;
+      color: #737373;
+    }
+
+    /* מודאלים */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 50;
+      background-color: rgba(0, 0, 0, 0.5);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+      overflow-y: auto;
+    }
+
+    .modal-card {
+      background-color: #ffffff;
+      border: 1px solid #d4d4d4;
+      border-radius: 16px;
+      width: 100%;
+      max-height: 90vh;
+      overflow-y: auto;
+      padding: 24px;
+      box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.15);
+      margin: auto;
+    }
+
+    .modal-card-lg {
+      max-width: 672px;
+    }
+
+    .modal-card-sm {
+      max-width: 512px;
+    }
+
+    .modal-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      border-bottom: 1px solid #e5e5e5;
+      padding-bottom: 12px;
+      margin-bottom: 16px;
+    }
+
+    .modal-meta-left {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+      font-size: 12px;
+      font-weight: 700;
+    }
+
+    .modal-meta-right {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .modal-location {
+      color: #404040;
+    }
+
+    .modal-title {
+      margin: 0 0 12px;
+      font-size: 22px;
+      font-weight: 900;
+      line-height: 1.35;
+    }
+
+    .modal-title-sm {
+      margin: 0;
+      font-size: 18px;
+      font-weight: 900;
+    }
+
+    .modal-body-paragraphs {
+      font-size: 15px;
+      color: #171717;
+      line-height: 1.7;
+      margin-bottom: 20px;
+    }
+
+    .modal-body-paragraphs p {
+      margin: 0 0 12px;
+    }
+
+    .modal-body-paragraphs p:last-child {
+      margin-bottom: 0;
+    }
+
+    .modal-tags-divider {
+      padding-bottom: 20px;
+      margin-bottom: 20px;
+      border-bottom: 1px solid #e5e5e5;
+    }
+
+    .modal-tags-divider .tags-list {
+      margin-bottom: 0;
+    }
+
+    .comments-heading {
+      margin: 0 0 12px;
+      font-size: 16px;
+      font-weight: 900;
+    }
+
+    .comments-list {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      margin-bottom: 20px;
+    }
+
+    .comment-box {
+      border: 1px solid #e5e5e5;
+      border-radius: 12px;
+      padding: 12px;
+      background-color: #fafafa;
+    }
+
+    .comment-author {
+      font-size: 12px;
+      font-weight: 900;
+      margin-bottom: 4px;
+    }
+
+    .comment-text {
+      margin: 0;
+      font-size: 14px;
+      color: #262626;
+      line-height: 1.6;
+    }
+
+    .empty-muted {
+      margin: 0;
+      font-size: 12px;
+      color: #737373;
+    }
+
+    /* טפסים בתוך מודאלים */
+    .form-panel {
+      border: 1px solid #d4d4d4;
+      border-radius: 12px;
+      padding: 14px;
+      background-color: #fafafa;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .form-panel-title {
+      font-size: 12px;
+      font-weight: 900;
+    }
+
+    .form-field {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+      margin-bottom: 12px;
+    }
+
+    .form-field:last-child {
+      margin-bottom: 0;
+    }
+
+    .form-label {
+      font-size: 12px;
+      font-weight: 700;
+    }
+
+    .form-input,
+    .form-textarea,
+    .form-select {
+      width: 100%;
+      font-family: inherit;
+      font-size: 14px;
+      color: #000000;
+      background-color: #ffffff;
+      border: 1px solid #d4d4d4;
+      border-radius: 8px;
+      padding: 8px 12px;
+    }
+
+    .form-input:focus,
+    .form-textarea:focus,
+    .form-select:focus {
+      outline: none;
+      border-color: #000000;
+    }
+
+    .form-textarea {
+      resize: vertical;
+      line-height: 1.6;
+    }
+
+    .form-grid-2 {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 12px;
+      margin-bottom: 12px;
+    }
+
+    @media (min-width: 640px) {
+      .form-grid-2 {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    .draft-comments-box {
+      border: 1px solid #e5e5e5;
+      border-radius: 12px;
+      padding: 12px;
+      background-color: #fafafa;
+      margin-bottom: 14px;
+    }
+
+    .draft-comments-list {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      margin-top: 8px;
+      margin-bottom: 10px;
+    }
+
+    .draft-comment-row {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 8px;
+      border: 1px solid #e5e5e5;
+      border-radius: 8px;
+      padding: 10px;
+      background-color: #ffffff;
+      font-size: 12px;
+    }
+
+    .draft-remove-btn {
+      background: none;
+      border: none;
+      color: #525252;
+      font-weight: 700;
+      cursor: pointer;
+      padding: 2px 6px;
+    }
+
+    .draft-remove-btn:hover {
+      color: #000000;
+    }
+
+    .draft-add-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 8px;
+      margin-bottom: 8px;
+    }
+
+    @media (min-width: 640px) {
+      .draft-add-grid {
+        grid-template-columns: 1fr 2fr;
+      }
+    }
+
+    .editor-footer-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      padding-top: 12px;
+      border-top: 1px solid #e5e5e5;
+    }
+
+    .editor-footer-left {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .book-details-list {
+      margin: 0;
+      padding-right: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      font-size: 14px;
+      line-height: 1.65;
+    }
+  </style>
+</head>
+<body>
+  <!-- סרגל ניווט עליון -->
+  <header class="top-header">
+    <div class="container header-inner">
+      <div class="brand-group">
+        <div class="brand-badge">NK</div>
+        <span class="brand-name">הפיד של נלסון</span>
+        <span class="brand-handle">@ninja_kid_official</span>
+      </div>
+
+      <div class="header-actions">
+        <button
+          type="button"
+          onclick="openPostEditorModal(null)"
+          class="btn btn-primary"
+        >
+          + פוסט חדש
+        </button>
+        <button
+          type="button"
+          onclick="openBookModal()"
+          class="btn btn-secondary"
+        >
+          פרטי הספר
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- תוכן ראשי -->
+  <main class="container main-content">
+    <!-- כרטיס פרופיל -->
+    <section class="profile-section" aria-label="פרופיל ילד נינג'ה">
+      <div class="profile-layout">
+        <!-- עמודת תמונת הפרופיל -->
+        <div class="profile-avatar-column">
+          <div class="avatar-frame">
+            <img
+              id="profile-avatar-img"
+              src="dcae6658-517b-4700-83e6-28935b40c6a3.png"
+              alt="תמונת הפרופיל של ילד נינג'ה"
+              class="avatar-img"
+              onerror="handleAvatarImageError()"
+            />
+            <div id="profile-avatar-fallback" class="avatar-fallback hidden">
+              <span class="fallback-code">NK</span>
+              <span class="fallback-label">ילד נינג'ה</span>
+            </div>
+          </div>
+
+          <input
+            type="file"
+            id="avatar-file-input"
+            accept="image/*"
+            class="hidden"
+            onchange="handleAvatarUpload(event)"
+          />
+
+          <div class="avatar-controls">
+            <button
+              type="button"
+              onclick="document.getElementById('avatar-file-input').click()"
+              class="btn btn-soft btn-xs"
+            >
+              החלף תמונה
+            </button>
+            <button
+              type="button"
+              onclick="resetAvatar()"
+              class="btn btn-ghost-danger btn-xs"
+            >
+              איפוס
+            </button>
+          </div>
+
+          <button
+            id="download-embedded-html-btn"
+            type="button"
+            onclick="downloadEmbeddedHtml()"
+            class="btn btn-secondary btn-xs mt-8 hidden"
+          >
+            הורד HTML מוטמע
+          </button>
+
+          <p class="avatar-note">
+            לחץ "החלף תמונה" כדי לבחור תמונה ולשמור עותק HTML עצמאי שכולל אותה.
+          </p>
+        </div>
+
+        <!-- עמודת פרטי הפרופיל -->
+        <div class="profile-info-column">
+          <div class="profile-top-row">
+            <div class="profile-titles">
+              <h1 class="profile-name">ילד נינג'ה</h1>
+              <span class="profile-divider">•</span>
+              <span class="profile-handle">@ninja_kid_official</span>
+            </div>
+
+            <div class="profile-top-buttons">
+              <button
+                type="button"
+                onclick="openPostEditorModal(1)"
+                class="btn btn-secondary"
+              >
+                שנה פוסט
+              </button>
+            </div>
+          </div>
+
+          <div class="stats-row">
+            <div>
+              <span id="stat-posts-count" class="stat-number">7</span>
+              <span class="stat-label">פוסטים</span>
+            </div>
+            <div>
+              <span class="stat-number">דאק קריק</span>
+              <span class="stat-label">מגרש הגרוטאות</span>
+            </div>
+            <div>
+              <span class="stat-number">14</span>
+              <span class="stat-label">תגובות דמויות</span>
+            </div>
+          </div>
+
+          <p class="profile-bio">
+            נלסון קיין — הנינג'ה האחרון בעולם. גיליתי את הכוחות שלי ביום ההולדת העשירי שלי, מתאמן עם סבתא פט וה"משחלף" שלה, מסתבך עם עכבישים ענקיים יחד עם קני, ומנסה לפענח את התעלומה של אבא תומאס קיין והמסוק האדום.
+          </p>
+
+          <p class="profile-book-credit">
+            פרויקט כיתתי מבוסס על הספר הראשון בסדרת <strong>ילד נינג'ה</strong>.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- סרגל כותרת הפיד ומתג תצוגה -->
+    <section aria-label="פיד הפוסטים">
+      <div class="feed-toolbar">
+        <div>
+          <h2 id="feed-heading" class="feed-title">הפיד של נלסון (7 פוסטים)</h2>
+          <p class="feed-subtitle">לחץ על פוסט כדי לקרוא אותו במלואו ולהוסיף תגובה, או לחץ "שנה פוסט" לעריכה.</p>
+        </div>
+
+        <div class="view-switcher" role="group" aria-label="בחירת תצוגת פיד">
+          <button
+            type="button"
+            id="btn-view-grid"
+            onclick="setViewMode('grid')"
+            class="view-btn is-active"
+          >
+            רשת פוסטים
+          </button>
+          <button
+            type="button"
+            id="btn-view-full"
+            onclick="setViewMode('full')"
+            class="view-btn"
+          >
+            פיד מלא
+          </button>
+        </div>
+      </div>
+
+      <!-- כאן מתרנדרים הפוסטים -->
+      <div id="posts-container" class="posts-grid"></div>
+    </section>
+  </main>
+
+  <!-- מודאל קריאת פוסט ותגובות -->
+  <div
+    id="post-modal"
+    class="modal-backdrop hidden"
+    onclick="handleBackdropClick(event, 'post-modal')"
+  >
+    <div id="post-modal-card" class="modal-card modal-card-lg"></div>
+  </div>
+
+  <!-- מודאל עריכה / הוספת פוסט -->
+  <div
+    id="editor-modal"
+    class="modal-backdrop hidden"
+    onclick="handleBackdropClick(event, 'editor-modal')"
+  >
+    <div id="editor-modal-card" class="modal-card modal-card-lg"></div>
+  </div>
+
+  <!-- מודאל פרטי הספר -->
+  <div
+    id="book-modal"
+    class="modal-backdrop hidden"
+    onclick="handleBackdropClick(event, 'book-modal')"
+  >
+    <div class="modal-card modal-card-sm">
+      <div class="modal-header">
+        <h2 class="modal-title-sm">אודות הפרויקט והספר</h2>
+        <button
+          type="button"
+          onclick="closeBookModal()"
+          class="btn btn-soft btn-sm"
+        >
+          סגור ✕
+        </button>
+      </div>
+
+      <ul class="book-details-list">
+        <li><strong>דמות ראשית:</strong> נלסון קיין ("ילד נינג'ה"), הנינג'ה האחרון בעולם.</li>
+        <li><strong>דמויות מלוות:</strong> סבתא פט הממציאה, קני בן הדוד, אמא, צ'רלס ברוק וראש העיר ברוק.</li>
+        <li><strong>מבנה הפיד:</strong> 7 פוסטים כרונולוגיים מתוך ההרפתקה הראשונה בדאק קריק כולל תגובות דמויות.</li>
+        <li><strong>שמירה מקומית:</strong> שינויים בפוסטים, הוספת תגובות והחלפת תמונת פרופיל נשמרים בדפדפן דרך <code>localStorage</code>.</li>
+      </ul>
+    </div>
+  </div>
+
+  <script>
+    const AVATAR_STORAGE_KEY = 'nelson_kain_custom_avatar_v1';
+    const POSTS_STORAGE_KEY = 'nelson_kain_posts_v1';
+    const DEFAULT_AVATAR_SRC = 'dcae6658-517b-4700-83e6-28935b40c6a3.png';
+
+    let currentViewMode = 'grid';
+    let posts = [];
+    let editingPostId = null;
+    let draftComments = [];
+    let uploadedAvatarDataUrl = '';
+
+    // ברירת מחדל ל-7 הפוסטים ותגובות הדמויות
+    function getDefaultPosts() {
+      return [
+        {
+          id: 1,
+          location: 'מגרש הגרוטאות, דאק קריק',
+          badge: '1 / 7',
+          title: 'פוסט 1 | בוקר יום ההולדת והגילוי',
+          body: 'היום מתחיל הכי מוזר שאפשר ביום הולדת העשירי שלי במגרש הגרוטאות בדאק קריק: התעוררתי עם עכביש על האף, נבהלתי, ובזמן שקפצתי הרגל שלי הסתבכה בשמיכה ובמקום ליפול עשיתי סלטה כפולה באוויר ונחתתי בצורה מושלמת. אחרי זה ראיתי שאני רואה מצוין בלי המשקפיים שלי. אמא שלי קראה לי לארוחת בוקר, ושם אמא שלי, סבתא פט ובן דוד שלי קני עשו לי מסיבת הפתעה עם עוגת שוקולד ענקית. בחלק של ההפתעות קיבלתי מאמא שלי שני סוודרים ענקיים של גיבורי על שהיו במבצע של שתיים במחיר של אחד, מבן דוד שלי קני קיבלתי חבילת שוקולדים וכשפתחתי אותה יש שם פתק שרשום "אני חייב לך", וסבתא שלי הביאה לי תיק משופשף עם חפצים מוזרים כמו פנס משולב עם תנור. סבתא שלי היא ממציאה עם המצאות מטורפות, כמו מייבש המיקרוגל שלפעמים מכווץ תחתונים ממידה אקסטרה לארג\' למידה אקסטרה סמול. כשאמא שלי אמרה להם שייזהרו בחוץ ושלא ישכח את המשקפיים שלה, אמרתי לה שאני כבר לא צריך אותם וסיפרתי על הדברים המוזרים שקרו ועל הסלטות, ואז אמא וסבתא התחילו לחשוד כי הן חשבו שמשהו יקרה ביום ההולדת העשירי שלי. הן סיפרו לי את האמת שאבא שלי, תומאס קיין, היה הנינג\'ה הגדול ביותר על פני כדור הארץ, ועכשיו הכוחות עברו אליי ואני הנינג\'ה האחרון. כשאמרתי שאני לא בטוח ופקפקתי בזה, סבתא שלי גררה כיסא מהשולחן ואמרה לי לנסות לקפוץ לאחור מעליו. כשקפצתי הרגל שלי הסתבכה במפת השולחן ומשכה אותה, הכל עף באוויר, פתאום ראיתי הכל בהילוך איטי, התגלגלתי לאחור באוויר והצלחתי לתפוס את עוגת השוקולד על כף הרגל. אמא אמרה שהייעוד שלי הוא להגן על אנשים מפני כוחות הרשע, וסבתא הבטיחה לעזור לי ללמוד להשתמש בכוחות – אבל בראש אני חושב איך אני אמור להיות נינג\'ה כשדברים כאלה טיפשיים קורים לי, כמו שרק אתמול התחתונים שלי היו הפוכים.',
+          tags: ['#ילדנינגה', '#יוםהולדת10', '#כוחותנינגה', '#סבתאפט'],
+          comments: [
+            {
+              author: 'אמא',
+              text: 'מזל טוב אהוב שלי! גם אם התחתונים שלך היו הפוכים אתמול, אני מאמינה בך – קודם תאכל ארוחת בוקר ורק אז נדבר על להגן על העולם.'
+            },
+            {
+              author: 'קני',
+              text: 'הצלת את העוגה על הרגל כמו מאסטר שף, והשוקולדים היו מעולים... אני חייב לך!'
+            }
+          ]
+        },
+        {
+          id: 2,
+          location: 'המעבדה הסודית של סבתא פט',
+          badge: '2 / 7',
+          title: 'פוסט 2 | אימוני נינג\'ה והמצאות במעבדה',
+          body: 'הלכתי עם קני לבית המלאכה של סבתא פט בקצה מגרש הגרוטאות בדאק קריק, ושם שמתי לב שאני מצליח לקפוץ מעל ערמות של גרוטאות בלי ליפול אפילו פעם אחת. קני סחב איתו פרוסה ענקית של עוגת יום ההולדת – שלטענתו הייתה רק הפרוסה השלישית שלו מהבוקר – כי הוא התעקש שיהיה רעב בזמן העבודה. בבית המלאכה סבתא הראתה לנו איך הפכה את מייבש המיקרוגל ל"משחלף" עם צינור ופיה שמקטין או מגדיל חפצים עד פי עשרה. פתאום נפלטה לה בטעות קרן לייזר, משכתי את קני בדיוק בזמן, נשמע צליל כמו של מטבע, וצלחת העוגה שלו התכווצה לגודל של עיפרון – ואז סבתא כיווצה לי גם את הסווטשירטים הענקיים למידה מושלמת. משם סבתא לחצה על לבנים בקיר, פתחה מעבר חשוך אל תוך הר הצמיגים וחשפה את המעבדה הסודית שלה, ומסתבר שתיק הגב משמש כמקור כוח למכשירים וקופסאות פלסטרים לנינג\'ה מתחיל. כשפקפקתי בעצמי שאני חלש מדי, סבתא הסבירה שהכוח האמיתי בא מהראש ומהלב ושצריך להמשיך לנסות גם כשלא מצליחים בניסיון הראשון.',
+          tags: ['#אימונים', '#המשחלף', '#סבתאפט', '#קני'],
+          comments: [
+            {
+              author: 'סבתא פט',
+              text: 'הראש שלך והלב שלך חזקים יותר מכל המצאה שלי – ופלסטרים תמיד כדאי שיהיו בהישג יד.'
+            },
+            {
+              author: 'קני',
+              text: 'אפילו לא סיימתי את הפרוסה השלישית והיא כבר התכווצה מול העיניים, אבל לפחות הסווטשירט יושב עליך בול.'
+            }
+          ]
+        },
+        {
+          id: 3,
+          location: 'היער שליד דארק קריק',
+          badge: '3 / 7',
+          title: 'פוסט 3 | טיול ליער והאבן הסגולה',
+          body: 'למחרת בבוקר הלכתי לחפש את אמא ושאלתי אותה על אבא, והיא סיפרה שגם הוא חשש להיכשל בהתחלה אבל למד להיות אמיץ – כי אומץ לב הוא למצוא את האומץ לעשות את הדבר הנכון גם כשמפחדים. מיד הערתי את קני וגררתי אותו החוצה למגרש הגרוטאות, שם סבתא עמדה ליד חבית עם שורת פחיות במרחק של כעשרה מטרים והסבירה שהיום נתאמן על כוח המחשבה ועל קליעה בעזרת "דיסקיות נינג\'ה" – מכסי פחיות ישנים. בהתחלה פספסתי והייתי ממש גרוע בזה: הדיסקית הראשונה סטה ימינה וקצצה את הקצה של הבננה החמישית של קני, והשנייה סטה שמאלה וקטצה עוד חתיכה מהבננה שלו. סבתא אמרה לי לא למהר, לדמיין את המסלול המדויק ולהאמין שאני מסוגל, ואחרי שהתרכזתי ודמיינתי פגעתי בפחית הראשונה ואז ברצף בחמש הפחיות האחרונות. בסוף האימון סבתא הזכירה שיש לנו טיול בחיק הטבע ביער ונתנה לי את התיק החדש שלי – ואני וקני בכלל לא התלהבנו מהמחשבה של חרקים ועכבישים ביער.',
+          tags: ['#היער', '#האבןהסגולה', '#טיול', '#קני'],
+          comments: [
+            {
+              author: 'סבתא פט',
+              text: 'הנה הוכחה שגם ממכסי פחיות וראש מרוכז אפשר להשיג תוצאות כשמתאמנים – מחר מצפה לנו עבודה רבה.'
+            },
+            {
+              author: 'קני',
+              text: 'הבננה החמישית שלי כמעט הפכה לסלט פירות בגללך, ועכשיו עוד צריך להתרוצץ ביער עם חרקים ועכבישים?'
+            }
+          ]
+        },
+        {
+          id: 4,
+          location: 'היער שליד דאק קריק',
+          badge: '4 / 7',
+          title: 'פוסט 4 | העכביש הענקי והמסוק האדום',
+          body: 'הגענו לתחילת השביל ליער ושם ראיתי את צ\'רלס ברוק, הבן של ראש העיר ברוק, שהושיט יד כאילו הוא בא לטפוח לי על הכתף ובמקום זה תפס את תגית המחיר הזולה שנשארה לי על הסוודר החדש והראה אותה לכולם בצחוק. קני התעצבן מאוד, בא להרביץ לברוק, הצלחתי לתפוס אותו, וכמעט פלט שאני הנינג\'ה האחרון בזמן שהחזקתי אותו. פתאום זינק מתוך העצים עכביש מפלצתי ענקי עם שיניים בגודל סכינים, וקני שלף את דוחה החרקים שהביא איתו והתחיל לרסס. צ\'רלס חטף לו את דוחה החרקים וריסס על כולו, בעוד שמעלינו חלף מסוק אדום וקול במגפון הכריז שהעכביש הענקי ("הטירנוביש") מת על דוחה חרקים – ומיד העכביש הסתער על צ\'רלס ועטף אותו בקוּרים. נזכרתי שהייעוד שלי הוא להגן על אנשים גם על בריונים, ריססתי באוויר את דוחה החרקים כדי למשוך את העכביש אליי ולשחרר את צ\'רלס, ושלחתי את קני להחזיר אותו לאוטובוס. העכביש רדף אחריי עד שפת צוק מעל נהר סוער, וניסיתי לזרוק את דוחה החרקים מעבר לצוק כדי להבריח אותו, אבל הספריי נתפס על אחד הענפים שהיו על הצוק. העכביש תפס לי את הקרסול בקוּר ומשך אותי אליו, אבל התגלגלתי כך שהשיניים של העכביש חתכו את הקוּר, ואז זרקתי אבן קטנה וסגולה על פחית דוחה החרקים שנתקעה על הענף – הפחית נפלה והתגלגלה אל הנהר, העכביש קפץ אחריה מעבר לצוק, ואני רצתי חזרה לאוטובוס.',
+          tags: ['#עכבישענקי', '#המסוקהאדום', '#האבןהסגולה', '#נינגה'],
+          comments: [
+            {
+              author: 'קני',
+              text: 'אמרתי לך להשאיר את צ\'רלס לעכביש, אבל מזל שהזריקה שלך עם האבן עובדת יותר טוב מהזריקה על הבננה שלי!'
+            },
+            {
+              author: 'צ\'רלס ברוק',
+              text: 'לא הייתי צריך שום עזרה ממך ומסוודר המבצעים שלך, הכול היה לגמרי בשליטה!'
+            }
+          ]
+        },
+        {
+          id: 5,
+          location: 'המעבדה הסודית של סבתא פט',
+          badge: '5 / 7',
+          title: 'פוסט 5 | הסוד של אבא והתוכנית נגד העכבישים',
+          body: 'כשחזרנו הביתה מהיער, אמא וסבתא פט בדקו שאני בסדר ושהטייס מהמסוק האדום לא זיהה אותי בזכות הכובע של הסוודר החדש. ירדנו למעבדה הסודית של סבתא, התיישבנו ליד השולחן, ושם היא סיפרה לי שאבא שלי, תומאס קיין, יצא פעם למשימת נינג\'ה ופשוט נעלם. סבתא חשדה שמי שעומד מאחורי העכביש הענקי הוא סטודנט מבריק ומסוכן לשעבר שלה מהאוניברסיטה, שגנב לה מחקרים ויוצר מפלצות כדי להבריח את התושבים מדאק קריק ולחפש בשקט אבן סגולה נדירה – ואני קלטתי שזו בדיוק האבן השטוחה והעגולה שזרקתי ביער על דוחה החרקים. סבתא בדקה במחשב שלה וגילתה שנחיל שלם של עכבישים ענקיים כבר בדרך מהרי דאק קריק אל העיר. קני הציע להגדיל כמה יונים עם "המשחלף" כדי שיאכלו את העכבישים (ואפילו התלהב שיונת ענק תוכל להפיל "פצצות" על צ\'רלס ברוק), אבל אמא העדיפה את הרעיון שלי – לכווץ את העכבישים בחזרה לגודל רגיל, אז סבתא חיברה את המשחלף לתיק הגב שלי לקראת הקרב.',
+          tags: ['#תומאסקיין', '#הסוד', '#סבתאפט', '#המשחלף'],
+          comments: [
+            {
+              author: 'קני',
+              text: 'תודו שלהקת יוני ענק היה יכול להיות הנשק הכי קטלני בדאק קריק – לפחות תנו לי לנסות להגדיל אחת!'
+            },
+            {
+              author: 'סבתא פט',
+              text: 'המשחלף מוכן ומחובר לתיק שלך, נלסון. תשמור על עצמך ושמור עליו מכל משמר.'
+            }
+          ]
+        },
+        {
+          id: 6,
+          location: 'כיכר העיר וחניון הסופרמרקט, דאק',
+          badge: '6 / 7',
+          title: 'פוסט 6 | הקרב בכיכר העיר והחניון',
+          body: 'למחרת בבוקר התעוררתי מצלצול חזק באוזניים והבנתי שהעכבישים הענקיים תוקפים את כיכר העיר. סבתא פט נתנה לי תחפושת נינג\'ה מאולתרת מגרב ספורט עם חורים לעיניים ואת הנעליים הסולאריות שפועלות על השמש, וכשאין שמש הם רצים אחורה ("מקווה שהיא עשתה כמה שינויים"), ואז פשוט התחלתי לרוץ לכיוון העיר, נסגרה השמש עם העננים ואז התחלתי לרוץ אחורה – אז היה לי רעיון טוב להשתמש בפנס-תנור כדי להפעיל אותן ולרוץ קדימה. כל התושבים, כולל ראש העיר ברוק, היו לכודים בקורים, ואז קני הגיע על סקייטבורד כשהוא מלקק גביע גלידה ומחזיק מתחת לזרוע כפכף גומי ענק על מנת למעוך את העכבישים, אבל כשניסיתי לירות עם "המשחלף" וקני קפץ הצידה, פגעתי בטעות קודם במשאית זבל ואז בגביע הגלידה של קני. עלה לי רעיון להביא ספריי נגד עכבישים מהסופרמרקט, בדיוק כשטרנטולה ענקית תקפה את שרה וסבא שלה וזרקתי דיסקית נינג\'ה מהתיק כדי להסיח את העכביש, בזמן שהמסוק האדום השמיע רעש ששולט בעכבישים והם התקדמו לעבר קבוצת הקשישים. קני יצא עם עגלת סופר מלאה בספריי נגד עכבישים, תקעתי דיסקית נינג\'ה בכל מכל כדי שנוכל לפוצץ את כולם בבת אחת, משכנו את העכבישים לחניון של הסופרמרקט וצעקתי להם "העכבישים לכאן!", עד שכולם התרכזו בערימה אחת ליד העגלה והאיש במסוק צעק בכעס. יריתי במשחלף וכיווצתי את כל העכבישים, ואפילו כשהמסוק האדום התכווץ והתקרב קלטתי שהאיש שבתוכו נראה לי ממש מוכר.',
+          tags: ['#הקרבהגדול', '#המשחלף', '#נעלייםסולאריות', '#דאק'],
+          comments: [
+            {
+              author: 'קני',
+              text: 'הגלידה הלכה לפח, אבל הסקייטבורד, כפכף הגומי ועגלת הסופר סידרו לנו ניצחון מטורף!'
+            },
+            {
+              author: 'ראש העיר ברוק',
+              text: 'בשמי ובשם כל התושבים – כולל הקשישים ושרה וסבא שלה – תודה לילד הנינג\'ה על שהצלת את דאק!'
+            }
+          ]
+        },
+        {
+          id: 7,
+          location: 'הבית, דארק קריק',
+          badge: '7 / 7',
+          title: 'פוסט 7 | חגיגת הבראוניז והסוד של האיש במסוק',
+          body: 'חזרנו הביתה וחגגנו את הניצחון על העכבישים עם בראוניז חמים, בזמן שקני התחנן להגדיל אותם עם "המשחלף" וסבתא הזכירה שהכוחות נועדו לטובת הכלל ולא בשביל אוכל. פתאום הסתכלתי על התמונה של אבא שלי, תומאס קיין, על הקיר — והבנתי למה האיש מהמסוק האדום נראה לי כל כך מוכר: הוא היה גרסה כועסת ופרועה יותר של אבא שלי, וזה רק מראה שהסיפור הזה הולך להיות עוד יותר מטורף.',
+          tags: ['#בראוניז', '#תומאסקיין', '#המסוקהאדום', '#ילדנינגה'],
+          comments: [
+            {
+              author: 'קני',
+              text: 'להגדיל בראוניז זה לגמרי לטובת הכלל של הבטן שלי, אל תאמינו להם!'
+            },
+            {
+              author: 'סבתא פט',
+              text: 'התעלומה של אבא שלך ושל האיש במסוק רק מתחילה, נלסון — ואנחנו נהיה מוכנים.'
+            }
+          ]
+        }
+      ];
+    }
+
+    // פונקציית עזר למניעת הזרקת HTML בתוכן דינמי
+    function escapeHtml(value) {
+      return String(value ?? '')
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;')
+        .replace(/'/g, '&#39;');
+    }
+
+    // טעינת פוסטים מ-localStorage או ברירת מחדל
+    function loadPostsFromStorage() {
+      try {
+        const raw = localStorage.getItem(POSTS_STORAGE_KEY);
+        if (raw) {
+          const parsed = JSON.parse(raw);
+          if (Array.isArray(parsed) && parsed.length > 0) {
+            posts = parsed;
+            return;
+          }
+        }
+      } catch (err) {
+        console.error('שגיאה בטעינת פוסטים מ-localStorage:', err);
+      }
+      posts = getDefaultPosts();
+    }
+
+    // שמירת פוסטים ל-localStorage
+    function savePostsToStorage() {
+      try {
+        localStorage.setItem(POSTS_STORAGE_KEY, JSON.stringify(posts));
+      } catch (err) {
+        console.error('שגיאה בשמירת פוסטים ל-localStorage:', err);
+      }
+    }
+
+    // עדכון מונה הפוסטים והכותרות
+    function syncPostsSummary() {
+      const countEl = document.getElementById('stat-posts-count');
+      const headingEl = document.getElementById('feed-heading');
+      if (countEl) countEl.textContent = String(posts.length);
+      if (headingEl) headingEl.textContent = `הפיד של נלסון (${posts.length} פוסטים)`;
+    }
+
+    // החלפת מצב תצוגה: רשת פוסטים או פיד מלא
+    function setViewMode(mode) {
+      currentViewMode = mode === 'full' ? 'full' : 'grid';
+
+      const container = document.getElementById('posts-container');
+      const gridBtn = document.getElementById('btn-view-grid');
+      const fullBtn = document.getElementById('btn-view-full');
+
+      if (container) {
+        container.classList.toggle('is-full-feed', currentViewMode === 'full');
+      }
+
+      if (gridBtn && fullBtn) {
+        gridBtn.classList.toggle('is-active', currentViewMode === 'grid');
+        fullBtn.classList.toggle('is-active', currentViewMode === 'full');
+      }
+
+      renderFeed();
+    }
+
+    // טיפול בשגיאת טעינת תמונת פרופיל
+    function handleAvatarImageError() {
+      const imgEl = document.getElementById('profile-avatar-img');
+      const fallbackEl = document.getElementById('profile-avatar-fallback');
+      if (imgEl) imgEl.classList.add('hidden');
+      if (fallbackEl) fallbackEl.classList.remove('hidden');
+    }
+
+    // טעינת תמונת פרופיל שמורה אם קיימת
+    function loadAvatarFromStorage() {
+      try {
+        const saved = localStorage.getItem(AVATAR_STORAGE_KEY);
+        if (saved && saved.startsWith('data:image/')) {
+          uploadedAvatarDataUrl = saved;
+          applyAvatarSource(saved, true);
+          return;
+        }
+      } catch (err) {
+        console.error('שגיאה בטעינת תמונת פרופיל:', err);
+      }
+      uploadedAvatarDataUrl = '';
+      applyAvatarSource(DEFAULT_AVATAR_SRC, false);
+    }
+
+    // הצגת תמונת פרופיל וניהול כפתור הורדת HTML מוטמע
+    function applyAvatarSource(src, isUploadedCustom) {
+      const imgEl = document.getElementById('profile-avatar-img');
+      const fallbackEl = document.getElementById('profile-avatar-fallback');
+      const downloadBtn = document.getElementById('download-embedded-html-btn');
+
+      if (imgEl) {
+        if (fallbackEl) fallbackEl.classList.add('hidden');
+        imgEl.classList.remove('hidden');
+        imgEl.src = src;
+      }
+
+      if (downloadBtn) {
+        downloadBtn.classList.toggle('hidden', !(isUploadedCustom && uploadedAvatarDataUrl));
+      }
+    }
+
+    // העלאת תמונת פרופיל חדשה מהמכשיר
+    function handleAvatarUpload(event) {
+      try {
+        const file = event && event.target && event.target.files ? event.target.files[0] : null;
+        if (!file) return;
+
+        const reader = new FileReader();
+        reader.onload = function (loadEvent) {
+          const dataUrl = loadEvent && loadEvent.target ? loadEvent.target.result : '';
+          if (typeof dataUrl === 'string' && dataUrl.startsWith('data:image/')) {
+            uploadedAvatarDataUrl = dataUrl;
+            try {
+              localStorage.setItem(AVATAR_STORAGE_KEY, dataUrl);
+            } catch (storageErr) {
+              console.warn('לא ניתן לשמור תמונה גדולה ב-localStorage:', storageErr);
+            }
+            applyAvatarSource(dataUrl, true);
+          }
+        };
+        reader.readAsDataURL(file);
+        event.target.value = '';
+      } catch (err) {
+        console.error('שגיאה בהעלאת תמונה:', err);
+      }
+    }
+
+    // איפוס תמונת פרופיל לברירת המחדל
+    function resetAvatar() {
+      try {
+        localStorage.removeItem(AVATAR_STORAGE_KEY);
+      } catch (err) {
+        console.error('שגיאה באיפוס תמונה:', err);
+      }
+      uploadedAvatarDataUrl = '';
+      applyAvatarSource(DEFAULT_AVATAR_SRC, false);
+    }
+
+    // הורדת קובץ HTML עם התמונה המוטמעת
+    function downloadEmbeddedHtml() {
+      try {
+        if (!uploadedAvatarDataUrl) return;
+        const clone = document.documentElement.cloneNode(true);
+        const avatarImg = clone.querySelector('#profile-avatar-img');
+        if (avatarImg) {
+          avatarImg.setAttribute('src', uploadedAvatarDataUrl);
+        }
+        const htmlString = '\x3c!DOCTYPE html>\n' + clone.outerHTML;
+        const blob = new Blob([htmlString], { type: 'text/html;charset=utf-8' });
+        const url = URL.createObjectURL(blob);
+        const link = document.createElement('a');
+        link.href = url;
+        link.download = 'nelson_kain_profile_embedded.html';
+        document.body.appendChild(link);
+        link.click();
+        document.body.removeChild(link);
+        URL.revokeObjectURL(url);
+      } catch (err) {
+        console.error('שגיאה בהורדת קובץ HTML:', err);
+      }
+    }
+
+    // רינדור כל הפוסטים בפיד
+    function renderFeed() {
+      syncPostsSummary();
+      const container = document.getElementById('posts-container');
+      if (!container) return;
+
+      if (!posts.length) {
+        container.innerHTML = `
+          <div class="post-card" style="grid-column: 1 / -1; text-align: center; cursor: default;">
+            <p class="post-card-title" style="text-decoration: none;">אין כרגע פוסטים בפיד.</p>
+            <div>
+              <button
+                type="button"
+                onclick="openPostEditorModal(null)"
+                class="btn btn-primary"
+              >
+                שנה פוסט / הוסף פוסט
+              </button>
+            </div>
+          </div>
+        `;
+        return;
+      }
+
+      container.innerHTML = posts
+        .map((post) => {
+          const tagsHtml = (post.tags || [])
+            .map((tag) => `<span class="tag-chip">${escapeHtml(tag)}</span>`)
+            .join('');
+
+          const commentsPreviewHtml =
+            currentViewMode === 'full'
+              ? `
+                <div class="full-feed-comments">
+                  <div class="full-feed-comments-title">תגובות (${post.comments.length}):</div>
+                  ${post.comments
+                    .map(
+                      (c) => `
+                      <div class="full-feed-comment-item">
+                        <span class="comment-author-inline">${escapeHtml(c.author)}:</span>
+                        <span class="comment-text-inline">${escapeHtml(c.text)}</span>
+                      </div>
+                    `
+                    )
+                    .join('')}
+                </div>
+              `
+              : '';
+
+          return `
+            <article
+              onclick="openPostModal(${post.id})"
+              class="post-card"
+            >
+              <div>
+                <div class="post-card-top">
+                  <div class="post-card-location-wrap">
+                    <span class="post-num-circle">${post.id}</span>
+                    <span class="post-location-text">${escapeHtml(post.location)}</span>
+                  </div>
+                  <div class="post-card-top-right">
+                    <button
+                      type="button"
+                      onclick="event.stopPropagation(); openPostEditorModal(${post.id})"
+                      class="btn btn-soft btn-xs"
+                    >
+                      שנה פוסט
+                    </button>
+                    <span class="post-badge">${escapeHtml(post.badge)}</span>
+                  </div>
+                </div>
+
+                <h3 class="post-card-title">
+                  ${escapeHtml(post.title)}
+                </h3>
+
+                <p class="post-card-body ${currentViewMode === 'grid' ? 'is-clamped' : ''}">
+                  ${escapeHtml(post.body)}
+                </p>
+
+                ${commentsPreviewHtml}
+              </div>
+
+              <div class="post-card-footer">
+                <div class="tags-list">
+                  ${tagsHtml}
+                </div>
+
+                <div class="post-card-bottom-bar">
+                  <span class="post-card-hint">
+                    לחץ לקריאת הפוסט המלא
+                  </span>
+                  <button
+                    type="button"
+                    onclick="event.stopPropagation(); openPostModal(${post.id})"
+                    class="btn btn-secondary"
+                  >
+                    קרא פוסט ←
+                  </button>
+                </div>
+              </div>
+            </article>
+          `;
+        })
+        .join('');
+    }
+
+    // פתיחת מודאל קריאה מפורט לפוסט
+    function openPostModal(postId) {
+      try {
+        closeBookModal();
+        closePostEditorModal();
+
+        const post = posts.find((p) => Number(p.id) === Number(postId)) || posts[0];
+        const modal = document.getElementById('post-modal');
+        const card = document.getElementById('post-modal-card');
+        if (!post || !modal || !card) return;
+
+        const bodyParagraphs = String(post.body || '')
+          .split(/\n+/)
+          .filter(Boolean)
+          .map((line) => `<p>${escapeHtml(line)}</p>`)
+          .join('');
+
+        const tagsHtml = (post.tags || [])
+          .map((tag) => `<span class="tag-chip">${escapeHtml(tag)}</span>`)
+          .join('');
+
+        const commentsHtml =
+          Array.isArray(post.comments) && post.comments.length
+            ? post.comments
+                .map(
+                  (c) => `
+                  <div class="comment-box">
+                    <div class="comment-author">${escapeHtml(c.author)}</div>
+                    <p class="comment-text">${escapeHtml(c.text)}</p>
+                  </div>
+                `
+                )
+                .join('')
+            : `<p class="empty-muted">אין עדיין תגובות לפוסט הזה.</p>`;
+
+        card.innerHTML = `
+          <div class="modal-header">
+            <div class="modal-meta-left">
+              <span class="post-badge">${escapeHtml(post.badge)}</span>
+              <span class="modal-location">${escapeHtml(post.location)}</span>
+            </div>
+            <div class="modal-meta-right">
+              <button
+                type="button"
+                onclick="openPostEditorModal(${post.id})"
+                class="btn btn-soft btn-sm"
+              >
+                שנה פוסט
+              </button>
+              <button
+                type="button"
+                onclick="closePostModal()"
+                class="btn btn-soft btn-sm"
+              >
+                סגור ✕
+              </button>
+            </div>
+          </div>
+
+          <h2 class="modal-title">
+            ${escapeHtml(post.title)}
+          </h2>
+
+          <div class="modal-body-paragraphs">
+            ${bodyParagraphs}
+          </div>
+
+          <div class="modal-tags-divider">
+            <div class="tags-list">
+              ${tagsHtml}
+            </div>
+          </div>
+
+          <div>
+            <h3 class="comments-heading">
+              תגובות (${post.comments.length})
+            </h3>
+
+            <div class="comments-list">
+              ${commentsHtml}
+            </div>
+
+            <form onsubmit="submitComment(event, ${post.id})" class="form-panel">
+              <div class="form-panel-title">הוסף תגובה לפוסט</div>
+              <div class="form-field">
+                <label for="comment-author-input" class="form-label">שם / דמות</label>
+                <input
+                  id="comment-author-input"
+                  type="text"
+                  required
+                  placeholder="למשל: נלסון, קני, סבתא פט או השם שלך"
+                  class="form-input"
+                />
+              </div>
+              <div class="form-field">
+                <label for="comment-text-input" class="form-label">תוכן התגובה</label>
+                <textarea
+                  id="comment-text-input"
+                  rows="2"
+                  required
+                  placeholder="כתוב את התגובה שלך..."
+                  class="form-textarea"
+                ></textarea>
+              </div>
+              <div>
+                <button
+                  type="submit"
+                  class="btn btn-primary"
+                >
+                  פרסם תגובה
+                </button>
+              </div>
+            </form>
+          </div>
+        `;
+
+        modal.classList.remove('hidden');
+        document.body.classList.add('no-scroll');
+      } catch (err) {
+        console.error('שגיאה בפתיחת חלון קריאה:', err);
+      }
+    }
+
+    // סגירת מודאל קריאת פוסט
+    function closePostModal() {
+      const modal = document.getElementById('post-modal');
+      if (modal) {
+        modal.classList.add('hidden');
+      }
+      updateBodyScrollLock();
+    }
+
+    // שליחת תגובה חדשה ושמירתה ב-localStorage
+    function submitComment(event, postId) {
+      event.preventDefault();
+      try {
+        const authorEl = document.getElementById('comment-author-input');
+        const textEl = document.getElementById('comment-text-input');
+        const author = authorEl ? authorEl.value.trim() : '';
+        const text = textEl ? textEl.value.trim() : '';
+
+        if (!author || !text) return;
+
+        const targetPost = posts.find((p) => Number(p.id) === Number(postId));
+        if (!targetPost) return;
+
+        if (!Array.isArray(targetPost.comments)) {
+          targetPost.comments = [];
+        }
+
+        targetPost.comments.push({ author, text });
+        savePostsToStorage();
+        openPostModal(postId);
+        renderFeed();
+      } catch (err) {
+        console.error('שגיאה בהוספת תגובה:', err);
+      }
+    }
+
+    // רינדור טופס שינוי / הוספת פוסט
+    function renderPostEditorModal() {
+      const card = document.getElementById('editor-modal-card');
+      if (!card) return;
+
+      const isNew = editingPostId === null;
+      const currentPost = isNew
+        ? {
+            title: '',
+            location: 'דארק קריק',
+            badge: `${posts.length + 1} / ${posts.length + 1}`,
+            body: '',
+            tags: []
+          }
+        : posts.find((p) => Number(p.id) === Number(editingPostId)) || {
+            title: '',
+            location: '',
+            badge: '',
+            body: '',
+            tags: []
+          };
+
+      const postOptionsHtml = posts
+        .map(
+          (p) =>
+            `<option value="${p.id}" ${!isNew && Number(p.id) === Number(editingPostId) ? 'selected' : ''}>פוסט ${p.id}: ${escapeHtml(p.title)}</option>`
+        )
+        .join('');
+
+      const draftCommentsHtml = draftComments.length
+        ? draftComments
+            .map(
+              (c, idx) => `
+              <div class="draft-comment-row">
+                <div>
+                  <span class="comment-author-inline">${escapeHtml(c.author)}:</span>
+                  <span class="comment-text-inline">${escapeHtml(c.text)}</span>
+                </div>
+                <button
+                  type="button"
+                  onclick="removeDraftCommentRow(${idx})"
+                  class="draft-remove-btn"
+                >
+                  ✕
+                </button>
+              </div>
+            `
+            )
+            .join('')
+        : `<p class="empty-muted">אין תגובות לפוסט זה.</p>`;
+
+      card.innerHTML = `
+        <div class="modal-header">
+          <h2 class="modal-title-sm">${isNew ? 'הוסף פוסט חדש' : 'שנה פוסט'}</h2>
+          <button
+            type="button"
+            onclick="closePostEditorModal()"
+            class="btn btn-soft btn-sm"
+          >
+            סגור ✕
+          </button>
+        </div>
+
+        <div class="form-field">
+          <label for="editor-post-selector" class="form-label">בחר פוסט לעריכה או צור פוסט חדש</label>
+          <select
+            id="editor-post-selector"
+            onchange="handleEditorSelectChange(this.value)"
+            class="form-select"
+          >
+            ${postOptionsHtml}
+            <option value="__new__" ${isNew ? 'selected' : ''}>+ פוסט חדש</option>
+          </select>
+        </div>
+
+        <form onsubmit="saveEditedOrNewPost(event)">
+          <div class="form-field">
+            <label for="edit-post-title" class="form-label">כותרת הפוסט</label>
+            <input
+              id="edit-post-title"
+              type="text"
+              required
+              value="${escapeHtml(currentPost.title)}"
+              placeholder="למשל: פוסט 1 | כותרת הפוסט"
+              class="form-input"
+            />
+          </div>
+
+          <div class="form-grid-2">
+            <div class="form-field">
+              <label for="edit-post-location" class="form-label">מיקום</label>
+              <input
+                id="edit-post-location"
+                type="text"
+                value="${escapeHtml(currentPost.location)}"
+                placeholder="למשל: דארק קריק"
+                class="form-input"
+              />
+            </div>
+            <div class="form-field">
+              <label for="edit-post-badge" class="form-label">תגית מספר / פרק</label>
+              <input
+                id="edit-post-badge"
+                type="text"
+                value="${escapeHtml(currentPost.badge)}"
+                placeholder="למשל: 1 / 7"
+                class="form-input"
+              />
+            </div>
+          </div>
+
+          <div class="form-field">
+            <label for="edit-post-body" class="form-label">תוכן הפוסט</label>
+            <textarea
+              id="edit-post-body"
+              rows="6"
+              required
+              placeholder="רשום או הדבק כאן את תוכן הפוסט..."
+              class="form-textarea"
+            >${escapeHtml(currentPost.body)}</textarea>
+          </div>
+
+          <div class="form-field">
+            <label for="edit-post-tags" class="form-label">תגיות (מופרדות בפסיק)</label>
+            <input
+              id="edit-post-tags"
+              type="text"
+              value="${escapeHtml((currentPost.tags || []).join(', '))}"
+              placeholder="#ילדנינגה, #המשחלף"
+              class="form-input"
+            />
+          </div>
+
+          <div class="draft-comments-box">
+            <div class="form-label">תגובות לפוסט</div>
+            <div class="draft-comments-list">${draftCommentsHtml}</div>
+
+            <div class="draft-add-grid">
+              <input
+                id="draft-comment-author"
+                type="text"
+                placeholder="שם / דמות"
+                class="form-input"
+              />
+              <input
+                id="draft-comment-text"
+                type="text"
+                placeholder="תוכן תגובה..."
+                class="form-input"
+              />
+            </div>
+            <button
+              type="button"
+              onclick="addDraftCommentRow()"
+              class="btn btn-soft btn-sm"
+            >
+              + הוסף תגובה
+            </button>
+          </div>
+
+          <div class="editor-footer-actions">
+            <div class="editor-footer-left">
+              <button
+                type="submit"
+                class="btn btn-primary"
+              >
+                שמור שינויים
+              </button>
+              <button
+                type="button"
+                onclick="closePostEditorModal()"
+                class="btn btn-soft"
+              >
+                ביטול
+              </button>
+            </div>
+
+            ${
+              !isNew
+                ? `<button
+                    type="button"
+                    onclick="deleteExistingPost(${editingPostId})"
+                    class="btn btn-ghost-danger"
+                  >
+                    מחק פוסט
+                  </button>`
+                : ''
+            }
+          </div>
+        </form>
+      `;
+    }
+
+    // פתיחת מודאל שינוי / הוספת פוסט
+    function openPostEditorModal(postId) {
+      try {
+        closeBookModal();
+        closePostModal();
+
+        const modal = document.getElementById('editor-modal');
+        if (!modal) return;
+
+        if (postId === null || postId === undefined) {
+          editingPostId = null;
+          draftComments = [];
+        } else {
+          const found = posts.find((p) => Number(p.id) === Number(postId)) || posts[0] || null;
+          if (found) {
+            editingPostId = found.id;
+            draftComments = Array.isArray(found.comments)
+              ? found.comments.map((c) => ({ author: c.author, text: c.text }))
+              : [];
+          } else {
+            editingPostId = null;
+            draftComments = [];
+          }
+        }
+
+        renderPostEditorModal();
+        modal.classList.remove('hidden');
+        document.body.classList.add('no-scroll');
+      } catch (err) {
+        console.error('שגיאה בפתיחת עורך הפוסט:', err);
+      }
+    }
+
+    // סגירת מודאל עריכת הפוסט
+    function closePostEditorModal() {
+      const modal = document.getElementById('editor-modal');
+      if (modal) {
+        modal.classList.add('hidden');
+      }
+      editingPostId = null;
+      draftComments = [];
+      updateBodyScrollLock();
+    }
+
+    // מעבר בין פוסטים או לפוסט חדש בתוך מודאל העריכה
+    function handleEditorSelectChange(selectedValue) {
+      if (selectedValue === '__new__') {
+        openPostEditorModal(null);
+      } else {
+        openPostEditorModal(Number(selectedValue));
+      }
+    }
+
+    // הוספת שורת תגובה לטיוטת הפוסט בעורך
+    function addDraftCommentRow() {
+      const authorEl = document.getElementById('draft-comment-author');
+      const textEl = document.getElementById('draft-comment-text');
+      const author = authorEl ? authorEl.value.trim() : '';
+      const text = textEl ? textEl.value.trim() : '';
+      if (!author || !text) return;
+
+      draftComments.push({ author, text });
+      renderPostEditorModal();
+    }
+
+    // הסרת שורת תגובה מהטיוטה בעורך
+    function removeDraftCommentRow(index) {
+      draftComments.splice(index, 1);
+      renderPostEditorModal();
+    }
+
+    // שמירת פוסט חדש או עריכת פוסט קיים
+    function saveEditedOrNewPost(event) {
+      event.preventDefault();
+      try {
+        const titleEl = document.getElementById('edit-post-title');
+        const locationEl = document.getElementById('edit-post-location');
+        const badgeEl = document.getElementById('edit-post-badge');
+        const tagsEl = document.getElementById('edit-post-tags');
+        const bodyEl = document.getElementById('edit-post-body');
+
+        const title = titleEl ? titleEl.value.trim() : '';
+        const location = locationEl ? locationEl.value.trim() : '';
+        const badge = badgeEl ? badgeEl.value.trim() : '';
+        const rawTags = tagsEl ? tagsEl.value.trim() : '';
+        const body = bodyEl ? bodyEl.value.trim() : '';
+
+        if (!title || !body) return;
+
+        const pendingAuthorEl = document.getElementById('draft-comment-author');
+        const pendingTextEl = document.getElementById('draft-comment-text');
+        const pendingAuthor = pendingAuthorEl ? pendingAuthorEl.value.trim() : '';
+        const pendingText = pendingTextEl ? pendingTextEl.value.trim() : '';
+        if (pendingAuthor && pendingText) {
+          draftComments.push({ author: pendingAuthor, text: pendingText });
+        }
+
+        const parsedTags = rawTags
+          ? rawTags
+              .split(',')
+              .map((t) => t.trim())
+              .filter(Boolean)
+              .map((t) => (t.startsWith('#') ? t : '#' + t))
+          : [];
+
+        if (editingPostId !== null) {
+          const idx = posts.findIndex((p) => Number(p.id) === Number(editingPostId));
+          if (idx !== -1) {
+            posts[idx] = {
+              ...posts[idx],
+              title,
+              location: location || posts[idx].location,
+              badge: badge || posts[idx].badge,
+              tags: parsedTags,
+              body,
+              comments: draftComments.map((c) => ({ author: c.author, text: c.text }))
+            };
+          }
+        } else {
+          const maxId = posts.reduce((acc, p) => Math.max(acc, Number(p.id) || 0), 0);
+          posts.push({
+            id: maxId + 1,
+            location: location || 'דארק קריק',
+            badge: badge || `${posts.length + 1} / ${posts.length + 1}`,
+            title,
+            body,
+            tags: parsedTags,
+            comments: draftComments.map((c) => ({ author: c.author, text: c.text }))
+          });
+        }
+
+        savePostsToStorage();
+        closePostEditorModal();
+        renderFeed();
+      } catch (err) {
+        console.error('שגיאה בשמירת הפוסט:', err);
+      }
+    }
+
+    // מחיקת פוסט קיים
+    function deleteExistingPost(postId) {
+      try {
+        posts = posts.filter((p) => Number(p.id) !== Number(postId));
+        savePostsToStorage();
+        closePostEditorModal();
+        renderFeed();
+      } catch (err) {
+        console.error('שגיאה במחיקת פוסט:', err);
+      }
+    }
+
+    // פתיחת מודאל פרטי הספר לעבודה
+    function openBookModal() {
+      try {
+        closePostModal();
+        closePostEditorModal();
+        const modal = document.getElementById('book-modal');
+        if (modal) {
+          modal.classList.remove('hidden');
+          document.body.classList.add('no-scroll');
+        }
+      } catch (err) {
+        console.error('שגיאה בפתיחת חלון פרטי הספר:', err);
+      }
+    }
+
+    // סגירת מודאל פרטי הספר לעבודה
+    function closeBookModal() {
+      const modal = document.getElementById('book-modal');
+      if (modal) {
+        modal.classList.add('hidden');
+      }
+      updateBodyScrollLock();
+    }
+
+    // סגירת מודאל בלחיצה על הרקע הכהה
+    function handleBackdropClick(event, modalId) {
+      if (event.target && event.target.id === modalId) {
+        if (modalId === 'post-modal') closePostModal();
+        if (modalId === 'book-modal') closeBookModal();
+        if (modalId === 'editor-modal') closePostEditorModal();
+      }
+    }
+
+    // נעילה/שחרור גלילה של הדף לפי מצב המודאלים
+    function updateBodyScrollLock() {
+      const postModal = document.getElementById('post-modal');
+      const bookModal = document.getElementById('book-modal');
+      const editorModal = document.getElementById('editor-modal');
+
+      const anyOpen =
+        (postModal && !postModal.classList.contains('hidden')) ||
+        (bookModal && !bookModal.classList.contains('hidden')) ||
+        (editorModal && !editorModal.classList.contains('hidden'));
+
+      if (!anyOpen) {
+        document.body.classList.remove('no-scroll');
+      }
+    }
+
+    // סגירה בעזרת מקש Escape
+    document.addEventListener('keydown', (event) => {
+      if (event.key === 'Escape') {
+        closePostModal();
+        closeBookModal();
+        closePostEditorModal();
+      }
+    });
+
+    // אתחול האפליקציה
+    (function init() {
+      loadAvatarFromStorage();
+      loadPostsFromStorage();
+      setViewMode('grid');
+    })();
+  </script>
+</body>
+</html>
